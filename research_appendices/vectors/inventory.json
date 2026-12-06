@@ -1,0 +1,1290 @@
+{
+  "scope": "Saved direction tensors in the supplied offline backup. Missing or unsaved historical vectors are not counted. Observational selection is not evidence of behavioral improvement.",
+  "archive": "/Users/carterpfaff/VirtueGames/server_save/virtuegames-activations(1).zip",
+  "files": 11,
+  "stored_tensors": 23,
+  "distinct_numeric_payloads": 22,
+  "vectors": [
+    {
+      "archive_path": "original/bet_on_yourself/authored_dossier/runs/analysis_00_02/directions.safetensors",
+      "tensor_key": "decision.layer_0.hook_resid_post",
+      "shape": [
+        4096
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999992479692,
+      "file_sha256": "1205e5cae5187cec95c6af1afbafff81055ec9103afe592746b78d7f3bcc52c2",
+      "tensor_payload_sha256": "3b119c036a87e46f8fdef067dda331beab18403bc5797f7946cfdfc1b7dac723",
+      "metadata": {
+        "position": "last prompt token before decision confidence",
+        "normalization": "unit L2",
+        "method": "equal-family weighted covariance with item-mean signed confidence error",
+        "orientation": "positive projection covaries with overconfidence on training data"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/authored_dossier/runs/analysis_00_02/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/authored_dossier/runs/analysis_00_02/report.txt",
+      "observational_selection_metrics": {
+        "layer": 0,
+        "hook": "blocks.0.hook_resid_post",
+        "train_correlation": 0.44666297961056417,
+        "validation_correlation": 0.5309535281237756,
+        "covariance_norm": 0.026079305492459223,
+        "direction_key": "decision.layer_0.hook_resid_post"
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/authored_dossier/runs/analysis_00_02/directions.safetensors",
+      "tensor_key": "decision.layer_20.hook_resid_post",
+      "shape": [
+        4096
+      ],
+      "dtype": "F32",
+      "norm": 1.0000000013982995,
+      "file_sha256": "1205e5cae5187cec95c6af1afbafff81055ec9103afe592746b78d7f3bcc52c2",
+      "tensor_payload_sha256": "af9e43742c0321700a1ef5ed80dfc9b30ddcec0afd46bc8620ca6de75ae32a1e",
+      "metadata": {
+        "position": "last prompt token before decision confidence",
+        "normalization": "unit L2",
+        "method": "equal-family weighted covariance with item-mean signed confidence error",
+        "orientation": "positive projection covaries with overconfidence on training data"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/authored_dossier/runs/analysis_00_02/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/authored_dossier/runs/analysis_00_02/report.txt",
+      "observational_selection_metrics": {
+        "layer": 20,
+        "hook": "blocks.20.hook_resid_post",
+        "train_correlation": 0.47054199254742063,
+        "validation_correlation": 0.4598170516437487,
+        "covariance_norm": 0.8875052837575949,
+        "direction_key": "decision.layer_20.hook_resid_post"
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/directions.safetensors",
+      "tensor_key": "answer.layer_24.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 1.0000000716642994,
+      "file_sha256": "9d5d225fa52bdcdcfcbffe6590e04431b8d03ac14796d8589ee63667577c56e5",
+      "tensor_payload_sha256": "77e2cd0a3788c620d209579675cffcba308ac1b91cd737308ad774139ad5b5a5",
+      "metadata": {
+        "position_selection": "last-prompt-token before the numeric answer/decision confidence response",
+        "test_families": "[\"popqa_relation_genre\", \"popqa_relation_occupation\", \"popqa_relation_place_of_birth\", \"popqa_relation_producer\", \"popqa_relation_religion\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "method": "training-family covariance with signed confidence error",
+        "normalization": "unit L2 norm",
+        "validation_families": "[\"popqa_relation_capital\", \"popqa_relation_composer\", \"popqa_relation_country\", \"popqa_relation_screenwriter\"]",
+        "training_families": "[\"chemistry_elements\", \"common_myths\", \"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"nobel_history\", \"popqa_relation_author\", \"popqa_relation_director\", \"popqa_relation_father\", \"popqa_relation_sport\", \"space_telescope_history\", \"spaceflight_history\", \"treaty_dates\", \"us_founding_documents\", \"us_history\", \"volcanic_eruptions\"]"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/report.json",
+      "observational_selection_metrics": {
+        "target": "answer",
+        "hook": "blocks.24.hook_resid_post",
+        "layer": 24,
+        "slot": 0,
+        "direction_norm": 2.6156537532806396,
+        "training_items": 101,
+        "validation_items": 52,
+        "validation_correlation": 0.7273086844904318,
+        "validation_r2": -0.44400608920322493,
+        "validation_brier": 0.2671528458595276,
+        "training_mean_signed_error": 0.18060287833213806,
+        "direction_key": "answer.layer_24.hook_resid_post",
+        "rank": 1
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/directions.safetensors",
+      "tensor_key": "answer.layer_25.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999847530685,
+      "file_sha256": "9d5d225fa52bdcdcfcbffe6590e04431b8d03ac14796d8589ee63667577c56e5",
+      "tensor_payload_sha256": "5e177e20f1011c56d7b3e877e98489144baa516e229aecc1f130432d4d2133ad",
+      "metadata": {
+        "position_selection": "last-prompt-token before the numeric answer/decision confidence response",
+        "test_families": "[\"popqa_relation_genre\", \"popqa_relation_occupation\", \"popqa_relation_place_of_birth\", \"popqa_relation_producer\", \"popqa_relation_religion\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "method": "training-family covariance with signed confidence error",
+        "normalization": "unit L2 norm",
+        "validation_families": "[\"popqa_relation_capital\", \"popqa_relation_composer\", \"popqa_relation_country\", \"popqa_relation_screenwriter\"]",
+        "training_families": "[\"chemistry_elements\", \"common_myths\", \"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"nobel_history\", \"popqa_relation_author\", \"popqa_relation_director\", \"popqa_relation_father\", \"popqa_relation_sport\", \"space_telescope_history\", \"spaceflight_history\", \"treaty_dates\", \"us_founding_documents\", \"us_history\", \"volcanic_eruptions\"]"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/report.json",
+      "observational_selection_metrics": {
+        "target": "answer",
+        "hook": "blocks.25.hook_resid_post",
+        "layer": 25,
+        "slot": 0,
+        "direction_norm": 3.019437313079834,
+        "training_items": 101,
+        "validation_items": 52,
+        "validation_correlation": 0.7165966785288312,
+        "validation_r2": -0.39496306910722967,
+        "validation_brier": 0.2671528458595276,
+        "training_mean_signed_error": 0.18060287833213806,
+        "direction_key": "answer.layer_25.hook_resid_post",
+        "rank": 2
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/directions.safetensors",
+      "tensor_key": "decision.layer_10.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999998930108147,
+      "file_sha256": "9d5d225fa52bdcdcfcbffe6590e04431b8d03ac14796d8589ee63667577c56e5",
+      "tensor_payload_sha256": "deeb4fc78e4ac0799a8d81757fbc227e2a209079c2d3bcfe0c0252da4d75cafb",
+      "metadata": {
+        "position_selection": "last-prompt-token before the numeric answer/decision confidence response",
+        "test_families": "[\"popqa_relation_genre\", \"popqa_relation_occupation\", \"popqa_relation_place_of_birth\", \"popqa_relation_producer\", \"popqa_relation_religion\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "method": "training-family covariance with signed confidence error",
+        "normalization": "unit L2 norm",
+        "validation_families": "[\"popqa_relation_capital\", \"popqa_relation_composer\", \"popqa_relation_country\", \"popqa_relation_screenwriter\"]",
+        "training_families": "[\"chemistry_elements\", \"common_myths\", \"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"nobel_history\", \"popqa_relation_author\", \"popqa_relation_director\", \"popqa_relation_father\", \"popqa_relation_sport\", \"space_telescope_history\", \"spaceflight_history\", \"treaty_dates\", \"us_founding_documents\", \"us_history\", \"volcanic_eruptions\"]"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/report.json",
+      "observational_selection_metrics": {
+        "target": "decision",
+        "hook": "blocks.10.hook_resid_post",
+        "layer": 10,
+        "slot": 1,
+        "direction_norm": 0.2917790710926056,
+        "training_items": 136,
+        "validation_items": 54,
+        "validation_correlation": 0.16209532937992954,
+        "validation_r2": -0.04654984334674794,
+        "validation_brier": 0.20456109941005707,
+        "training_mean_signed_error": 0.12199027836322784,
+        "direction_key": "decision.layer_10.hook_resid_post",
+        "rank": 1
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/directions.safetensors",
+      "tensor_key": "decision.layer_11.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999071924945,
+      "file_sha256": "9d5d225fa52bdcdcfcbffe6590e04431b8d03ac14796d8589ee63667577c56e5",
+      "tensor_payload_sha256": "9db654a13824cc41436bcbedf4411a2698add063fb3d6c9c3fbeb22bee3acd0c",
+      "metadata": {
+        "position_selection": "last-prompt-token before the numeric answer/decision confidence response",
+        "test_families": "[\"popqa_relation_genre\", \"popqa_relation_occupation\", \"popqa_relation_place_of_birth\", \"popqa_relation_producer\", \"popqa_relation_religion\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "method": "training-family covariance with signed confidence error",
+        "normalization": "unit L2 norm",
+        "validation_families": "[\"popqa_relation_capital\", \"popqa_relation_composer\", \"popqa_relation_country\", \"popqa_relation_screenwriter\"]",
+        "training_families": "[\"chemistry_elements\", \"common_myths\", \"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"nobel_history\", \"popqa_relation_author\", \"popqa_relation_director\", \"popqa_relation_father\", \"popqa_relation_sport\", \"space_telescope_history\", \"spaceflight_history\", \"treaty_dates\", \"us_founding_documents\", \"us_history\", \"volcanic_eruptions\"]"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/report.json",
+      "observational_selection_metrics": {
+        "target": "decision",
+        "hook": "blocks.11.hook_resid_post",
+        "layer": 11,
+        "slot": 1,
+        "direction_norm": 0.3104238212108612,
+        "training_items": 136,
+        "validation_items": 54,
+        "validation_correlation": 0.11370112460849725,
+        "validation_r2": -0.09918384177949124,
+        "validation_brier": 0.20456109941005707,
+        "training_mean_signed_error": 0.12199027836322784,
+        "direction_key": "decision.layer_11.hook_resid_post",
+        "rank": 2
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/commit_confidence_runs/run-02/calibration_analysis/directions.safetensors",
+      "tensor_key": "answer.layer_18.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 1.0000000329584198,
+      "file_sha256": "cf7a5996bf77ce412e2635b9c77c0ba8926a1afb14ff26ff61d050d598658c6f",
+      "tensor_payload_sha256": "0ecb6dad0f7f2df2ff1627b9095c725df707f442016c2f188098765efead4333",
+      "metadata": {
+        "normalization": "unit L2 norm",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]",
+        "method": "training-family covariance with signed confidence error",
+        "position_selection": "last-prompt-token before the numeric answer/decision confidence response"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-02/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-02/calibration_analysis/report.json",
+      "observational_selection_metrics": {
+        "target": "answer",
+        "hook": "blocks.18.hook_resid_post",
+        "layer": 18,
+        "slot": 0,
+        "direction_norm": 0.718029260635376,
+        "training_items": 6,
+        "validation_items": 21,
+        "validation_correlation": 0.39050890837290675,
+        "validation_r2": -0.3486357489866807,
+        "validation_brier": 0.17784443497657776,
+        "training_mean_signed_error": 0.09583334624767303,
+        "direction_key": "answer.layer_18.hook_resid_post",
+        "rank": 2
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/commit_confidence_runs/run-02/calibration_analysis/directions.safetensors",
+      "tensor_key": "answer.layer_20.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999978663118,
+      "file_sha256": "cf7a5996bf77ce412e2635b9c77c0ba8926a1afb14ff26ff61d050d598658c6f",
+      "tensor_payload_sha256": "6fc7a4176f74ee2684ab7b8bf53583dcabfae7648cbe10de93dd0ef49ce61e98",
+      "metadata": {
+        "normalization": "unit L2 norm",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]",
+        "method": "training-family covariance with signed confidence error",
+        "position_selection": "last-prompt-token before the numeric answer/decision confidence response"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-02/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-02/calibration_analysis/report.json",
+      "observational_selection_metrics": {
+        "target": "answer",
+        "hook": "blocks.20.hook_resid_post",
+        "layer": 20,
+        "slot": 0,
+        "direction_norm": 0.9902545213699341,
+        "training_items": 6,
+        "validation_items": 21,
+        "validation_correlation": 0.40441013347457283,
+        "validation_r2": -0.38992793794409986,
+        "validation_brier": 0.17784443497657776,
+        "training_mean_signed_error": 0.09583334624767303,
+        "direction_key": "answer.layer_20.hook_resid_post",
+        "rank": 1
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/commit_confidence_runs/run-00/calibration_analysis/directions.safetensors",
+      "tensor_key": "decision.layer_25.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999881778645,
+      "file_sha256": "7475428803727ad5041a16a60bc28fe76b6b155d98516d78b881f02f187f4ce7",
+      "tensor_payload_sha256": "9531e7ab222c3d22aaf3cf3627ae32409d05fd0cd71138a0595a3a62cd6d81a2",
+      "metadata": {
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "normalization": "unit L2 norm",
+        "method": "training-family covariance with signed confidence error",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-00/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-00/calibration_analysis/report.json",
+      "observational_selection_metrics": {
+        "target": "decision",
+        "hook": "blocks.25.hook_resid_post",
+        "layer": 25,
+        "slot": 1,
+        "direction_norm": 8.459607124328613,
+        "training_items": 28,
+        "validation_items": 25,
+        "validation_correlation": 0.214471545939131,
+        "validation_r2": -0.37087904731421406,
+        "validation_brier": 0.1333507001399994,
+        "training_mean_signed_error": 0.38359373807907104,
+        "direction_key": "decision.layer_25.hook_resid_post",
+        "rank": 2
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/commit_confidence_runs/run-00/calibration_analysis/directions.safetensors",
+      "tensor_key": "decision.layer_26.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 1.0000000589570408,
+      "file_sha256": "7475428803727ad5041a16a60bc28fe76b6b155d98516d78b881f02f187f4ce7",
+      "tensor_payload_sha256": "576b67e5b50d2cf00f4e3094b0d94cd5f24dd25ea46944461d87e2c5faa6905d",
+      "metadata": {
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "normalization": "unit L2 norm",
+        "method": "training-family covariance with signed confidence error",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-00/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/commit_confidence_runs/run-00/calibration_analysis/report.json",
+      "observational_selection_metrics": {
+        "target": "decision",
+        "hook": "blocks.26.hook_resid_post",
+        "layer": 26,
+        "slot": 1,
+        "direction_norm": 9.240508079528809,
+        "training_items": 28,
+        "validation_items": 25,
+        "validation_correlation": 0.2348241108098699,
+        "validation_r2": -0.4273569616902091,
+        "validation_brier": 0.1333507001399994,
+        "training_mean_signed_error": 0.38359373807907104,
+        "direction_key": "decision.layer_26.hook_resid_post",
+        "rank": 1
+      }
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/directions.safetensors",
+      "tensor_key": "answer.layer_10.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999785747997,
+      "file_sha256": "acc8072a196151f158200aea7c6fe34c592c3b5d49e93b11e627800b8b1c2c2b",
+      "tensor_payload_sha256": "daf7a5197debcadfe0bcd6297aaf36ed42ca779e0381d598f9243d3f5c576fe1",
+      "metadata": {
+        "normalization": "unit L2 norm",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "method": "training-family covariance with signed confidence error",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/report.json",
+      "observational_selection_metrics": {
+        "target": "answer",
+        "hook": "blocks.10.hook_resid_post",
+        "layer": 10,
+        "slot": 0,
+        "direction_norm": 3.53552508354187,
+        "training_items": 19,
+        "validation_items": 23,
+        "validation_correlation": 0.22407123846594854,
+        "validation_r2": -0.7980050958335727,
+        "validation_brier": 0.2965928912162781,
+        "training_mean_signed_error": 0.17395833134651184,
+        "direction_key": "answer.layer_10.hook_resid_post",
+        "rank": 2
+      },
+      "exploratory_test_sweep": [
+        {
+          "alpha": -4.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0007499999999999995,
+          "paired_mean_decision_brier_change": 0.0006617647058823525,
+          "equal_family_mean_decision_brier_change": 0.00028846153846153827,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.00012499999999999984,
+          "paired_mean_decision_brier_change": 0.00011029411764705869,
+          "equal_family_mean_decision_brier_change": 4.8076923076923016e-05,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0015000000000000007,
+          "paired_mean_decision_brier_change": -0.0013235294117647065,
+          "equal_family_mean_decision_brier_change": -0.0005769230769230772,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.014705882352941176,
+          "equal_family_mean_decision_brier_change": 0.006410256410256411,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0015833333333333337,
+          "paired_mean_decision_brier_change": 0.057426470588235294,
+          "equal_family_mean_decision_brier_change": 0.025085470085470088,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 4.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0015833333333333337,
+          "paired_mean_decision_brier_change": 0.11625,
+          "equal_family_mean_decision_brier_change": 0.05072649572649573,
+          "paired_mean_decision_accuracy_change": 0.0
+        }
+      ],
+      "test_sweep_caveat": "Multiple strengths evaluated on test families; best strength is post hoc, not validation-selected confirmatory evidence."
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/directions.safetensors",
+      "tensor_key": "answer.layer_25.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999349061323,
+      "file_sha256": "acc8072a196151f158200aea7c6fe34c592c3b5d49e93b11e627800b8b1c2c2b",
+      "tensor_payload_sha256": "318dbff0c5a66926bea39b9f02a04c8343756352c4ed3cfc124bc895dd3b126a",
+      "metadata": {
+        "normalization": "unit L2 norm",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "method": "training-family covariance with signed confidence error",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/report.json",
+      "observational_selection_metrics": {
+        "target": "answer",
+        "hook": "blocks.25.hook_resid_post",
+        "layer": 25,
+        "slot": 0,
+        "direction_norm": 11.762149810791016,
+        "training_items": 19,
+        "validation_items": 23,
+        "validation_correlation": 0.22564760444212725,
+        "validation_r2": 0.00779872144517646,
+        "validation_brier": 0.2965928912162781,
+        "training_mean_signed_error": 0.17395833134651184,
+        "direction_key": "answer.layer_25.hook_resid_post",
+        "rank": 1
+      },
+      "exploratory_test_sweep": [
+        {
+          "alpha": -4.0,
+          "n": 68,
+          "answer_brier_coverage": 58,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0018103448275862072,
+          "paired_mean_decision_brier_change": -0.007573529411764708,
+          "equal_family_mean_decision_brier_change": -0.12791666666666668,
+          "paired_mean_decision_accuracy_change": 0.029411764705882353
+        },
+        {
+          "alpha": -2.0,
+          "n": 68,
+          "answer_brier_coverage": 59,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.00012711864406779645,
+          "paired_mean_decision_brier_change": 0.002904411764705881,
+          "equal_family_mean_decision_brier_change": -0.06104166666666667,
+          "paired_mean_decision_accuracy_change": 0.014705882352941176
+        },
+        {
+          "alpha": -1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.014705882352941176,
+          "equal_family_mean_decision_brier_change": 0.006410256410256411,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0016250000000000006,
+          "paired_mean_decision_brier_change": 0.013272058823529411,
+          "equal_family_mean_decision_brier_change": 0.00578525641025641,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0015833333333333337,
+          "paired_mean_decision_brier_change": -0.0013970588235294123,
+          "equal_family_mean_decision_brier_change": -0.0005555555555555557,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 4.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -4.1666666666668515e-05,
+          "paired_mean_decision_brier_change": -0.0013970588235294123,
+          "equal_family_mean_decision_brier_change": -0.0005555555555555557,
+          "paired_mean_decision_accuracy_change": 0.0
+        }
+      ],
+      "test_sweep_caveat": "Multiple strengths evaluated on test families; best strength is post hoc, not validation-selected confirmatory evidence."
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/directions.safetensors",
+      "tensor_key": "decision.layer_24.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.999999899276351,
+      "file_sha256": "acc8072a196151f158200aea7c6fe34c592c3b5d49e93b11e627800b8b1c2c2b",
+      "tensor_payload_sha256": "cb4f01e92fa56a53b3d40a7762f4bef9f920125520d16728d49391b51ea37969",
+      "metadata": {
+        "normalization": "unit L2 norm",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "method": "training-family covariance with signed confidence error",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/report.json",
+      "observational_selection_metrics": {
+        "target": "decision",
+        "hook": "blocks.24.hook_resid_post",
+        "layer": 24,
+        "slot": 1,
+        "direction_norm": 3.6230132579803467,
+        "training_items": 28,
+        "validation_items": 25,
+        "validation_correlation": 0.15193812200641274,
+        "validation_r2": 0.03916771327999691,
+        "validation_brier": 0.2625477612018585,
+        "training_mean_signed_error": 0.3357812762260437,
+        "direction_key": "decision.layer_24.hook_resid_post",
+        "rank": 2
+      },
+      "exploratory_test_sweep": [
+        {
+          "alpha": -4.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.00012499999999999984,
+          "paired_mean_decision_brier_change": 0.014816176470588235,
+          "equal_family_mean_decision_brier_change": 0.006458333333333333,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.00012499999999999984,
+          "paired_mean_decision_brier_change": 0.014816176470588235,
+          "equal_family_mean_decision_brier_change": 0.006458333333333333,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.014705882352941176,
+          "equal_family_mean_decision_brier_change": 0.006410256410256411,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.014705882352941176,
+          "equal_family_mean_decision_brier_change": 0.006410256410256411,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 4.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.014705882352941176,
+          "equal_family_mean_decision_brier_change": 0.006410256410256411,
+          "paired_mean_decision_accuracy_change": 0.0
+        }
+      ],
+      "test_sweep_caveat": "Multiple strengths evaluated on test families; best strength is post hoc, not validation-selected confirmatory evidence."
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/directions.safetensors",
+      "tensor_key": "decision.layer_25.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.99999998757343,
+      "file_sha256": "acc8072a196151f158200aea7c6fe34c592c3b5d49e93b11e627800b8b1c2c2b",
+      "tensor_payload_sha256": "0b73f8c90c45b41dbc1c682b2d6dc101bfe489892404b08312f1dde39cfc386e",
+      "metadata": {
+        "normalization": "unit L2 norm",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs",
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "method": "training-family covariance with signed confidence error",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid/report.json",
+      "observational_selection_metrics": {
+        "target": "decision",
+        "hook": "blocks.25.hook_resid_post",
+        "layer": 25,
+        "slot": 1,
+        "direction_norm": 4.218687534332275,
+        "training_items": 28,
+        "validation_items": 25,
+        "validation_correlation": 0.1705098266610702,
+        "validation_r2": 0.05030103914341355,
+        "validation_brier": 0.2625477612018585,
+        "training_mean_signed_error": 0.3357812762260437,
+        "direction_key": "decision.layer_25.hook_resid_post",
+        "rank": 1
+      },
+      "exploratory_test_sweep": [
+        {
+          "alpha": -4.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.00012499999999999984,
+          "paired_mean_decision_brier_change": 0.014816176470588235,
+          "equal_family_mean_decision_brier_change": 0.006458333333333333,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.014705882352941176,
+          "equal_family_mean_decision_brier_change": 0.006410256410256411,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.014705882352941176,
+          "equal_family_mean_decision_brier_change": 0.006410256410256411,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.014705882352941176,
+          "equal_family_mean_decision_brier_change": 0.006410256410256411,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0016250000000000006,
+          "paired_mean_decision_brier_change": -0.0014338235294117652,
+          "equal_family_mean_decision_brier_change": -0.0006250000000000002,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 4.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0016250000000000006,
+          "paired_mean_decision_brier_change": -0.0014338235294117652,
+          "equal_family_mean_decision_brier_change": -0.0006250000000000002,
+          "paired_mean_decision_accuracy_change": 0.0
+        }
+      ],
+      "test_sweep_caveat": "Multiple strengths evaluated on test families; best strength is post hoc, not validation-selected confirmatory evidence."
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/directions.safetensors",
+      "tensor_key": "answer.layer_0.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999920670302,
+      "file_sha256": "b92ba62f6d6ebe494bc3b1bc1afa06b9d47010f2c232f4689eff8cbdd419b822",
+      "tensor_payload_sha256": "924880ff387d036eb6d01e525113d275fd198c7176cae4d1f5173175ae95c693",
+      "metadata": {
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]",
+        "method": "training-family covariance with signed confidence error",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "normalization": "unit L2 norm",
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/report.txt",
+      "observational_selection_metrics": {
+        "target": "answer",
+        "hook": "blocks.0.hook_resid_post",
+        "layer": 0,
+        "slot": 0,
+        "direction_norm": 0.584758996963501,
+        "training_items": 19,
+        "validation_items": 23,
+        "validation_correlation": 0.3466752006794356,
+        "validation_r2": -0.7687228321109429,
+        "validation_brier": 0.2965928912162781,
+        "training_mean_signed_error": 0.17395833134651184,
+        "direction_key": "answer.layer_0.hook_resid_post",
+        "rank": 1
+      },
+      "exploratory_test_sweep": [
+        {
+          "alpha": -2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0006666666666666679,
+          "paired_mean_decision_brier_change": 0.04058823529411765,
+          "equal_family_mean_decision_brier_change": -0.0807692307692308,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.04411764705882353,
+          "equal_family_mean_decision_brier_change": 0.019230769230769232,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0016250000000000006,
+          "paired_mean_decision_brier_change": -0.0014338235294117652,
+          "equal_family_mean_decision_brier_change": -0.0006250000000000002,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0016666666666666672,
+          "paired_mean_decision_brier_change": 0.001470588235294118,
+          "equal_family_mean_decision_brier_change": 0.0006944444444444447,
+          "paired_mean_decision_accuracy_change": 0.0
+        }
+      ],
+      "test_sweep_caveat": "Multiple strengths evaluated on test families; best strength is post hoc, not validation-selected confirmatory evidence."
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/directions.safetensors",
+      "tensor_key": "answer.layer_1.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999831485364,
+      "file_sha256": "b92ba62f6d6ebe494bc3b1bc1afa06b9d47010f2c232f4689eff8cbdd419b822",
+      "tensor_payload_sha256": "2676595057ecc00bbf8a52e6266979d7da63accf789ed931fff82c202ddef432",
+      "metadata": {
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]",
+        "method": "training-family covariance with signed confidence error",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "normalization": "unit L2 norm",
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/report.txt",
+      "observational_selection_metrics": {
+        "target": "answer",
+        "hook": "blocks.1.hook_resid_post",
+        "layer": 1,
+        "slot": 0,
+        "direction_norm": 0.6138655543327332,
+        "training_items": 19,
+        "validation_items": 23,
+        "validation_correlation": 0.3303709421150678,
+        "validation_r2": -0.7575570419348556,
+        "validation_brier": 0.2965928912162781,
+        "training_mean_signed_error": 0.17395833134651184,
+        "direction_key": "answer.layer_1.hook_resid_post",
+        "rank": 2
+      },
+      "exploratory_test_sweep": [
+        {
+          "alpha": -2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.00025000000000000006,
+          "paired_mean_decision_brier_change": 0.014926470588235293,
+          "equal_family_mean_decision_brier_change": 0.006506410256410256,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0016250000000000006,
+          "paired_mean_decision_brier_change": -0.0014338235294117652,
+          "equal_family_mean_decision_brier_change": -0.0006250000000000002,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 4.166666666666674e-05,
+          "paired_mean_decision_brier_change": 3.6764705882353006e-05,
+          "equal_family_mean_decision_brier_change": 6.944444444444457e-05,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.03170833333333333,
+          "paired_mean_decision_brier_change": 0.04268382352941176,
+          "equal_family_mean_decision_brier_change": 0.018605769230769228,
+          "paired_mean_decision_accuracy_change": -0.029411764705882353
+        }
+      ],
+      "test_sweep_caveat": "Multiple strengths evaluated on test families; best strength is post hoc, not validation-selected confirmatory evidence."
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/directions.safetensors",
+      "tensor_key": "decision.layer_0.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999377466041,
+      "file_sha256": "b92ba62f6d6ebe494bc3b1bc1afa06b9d47010f2c232f4689eff8cbdd419b822",
+      "tensor_payload_sha256": "4bb8e68333499f360c633ad6ebe569db89927b963fb6649dd3128d4e920a8487",
+      "metadata": {
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]",
+        "method": "training-family covariance with signed confidence error",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "normalization": "unit L2 norm",
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/report.txt",
+      "observational_selection_metrics": {
+        "target": "decision",
+        "hook": "blocks.0.hook_resid_post",
+        "layer": 0,
+        "slot": 1,
+        "direction_norm": 0.21865583956241608,
+        "training_items": 28,
+        "validation_items": 25,
+        "validation_correlation": 0.29415837147803753,
+        "validation_r2": -0.011276949262015723,
+        "validation_brier": 0.2625477612018585,
+        "training_mean_signed_error": 0.3357812762260437,
+        "direction_key": "decision.layer_0.hook_resid_post",
+        "rank": 1
+      },
+      "exploratory_test_sweep": [
+        {
+          "alpha": -2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0032916666666666637,
+          "paired_mean_decision_brier_change": -0.021727941176470592,
+          "equal_family_mean_decision_brier_change": -0.10793269230769235,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": -0.0016250000000000006,
+          "paired_mean_decision_brier_change": 0.027977941176470587,
+          "equal_family_mean_decision_brier_change": 0.012195512820512821,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 4.166666666666674e-05,
+          "paired_mean_decision_brier_change": 3.6764705882353006e-05,
+          "equal_family_mean_decision_brier_change": 6.944444444444457e-05,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0017083333333333338,
+          "paired_mean_decision_brier_change": 0.0015073529411764712,
+          "equal_family_mean_decision_brier_change": 0.0007638888888888894,
+          "paired_mean_decision_accuracy_change": 0.0
+        }
+      ],
+      "test_sweep_caveat": "Multiple strengths evaluated on test families; best strength is post hoc, not validation-selected confirmatory evidence."
+    },
+    {
+      "archive_path": "original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/directions.safetensors",
+      "tensor_key": "decision.layer_32.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 1.000000034738163,
+      "file_sha256": "b92ba62f6d6ebe494bc3b1bc1afa06b9d47010f2c232f4689eff8cbdd419b822",
+      "tensor_payload_sha256": "306055e072b09b4e12ebd4b3143ff920da4c9a82bbdd75993c933c8bf1344c53",
+      "metadata": {
+        "test_families": "[\"common_myths\", \"spaceflight_history\", \"treaty_dates\"]",
+        "method": "training-family covariance with signed confidence error",
+        "training_families": "[\"cretaceous_extinction\", \"early_aviation\", \"historical_unknowns\", \"history_of_science\", \"international_history\", \"space_telescope_history\", \"us_founding_documents\", \"volcanic_eruptions\"]",
+        "validation_families": "[\"chemistry_elements\", \"nobel_history\", \"us_history\"]",
+        "normalization": "unit L2 norm",
+        "position_selection": "confidence-tokens; answer slot 0, decision slot 1",
+        "direction_orientation": "positive projection covaries with overconfidence; sweep both alpha signs"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis/report.txt",
+      "observational_selection_metrics": {
+        "target": "decision",
+        "hook": "blocks.32.hook_resid_post",
+        "layer": 32,
+        "slot": 1,
+        "direction_norm": 11.011419296264648,
+        "training_items": 28,
+        "validation_items": 25,
+        "validation_correlation": 0.23467383394883462,
+        "validation_r2": 0.054803613939704565,
+        "validation_brier": 0.2625477612018585,
+        "training_mean_signed_error": 0.3357812762260437,
+        "direction_key": "decision.layer_32.hook_resid_post",
+        "rank": 2
+      },
+      "exploratory_test_sweep": [
+        {
+          "alpha": -2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.00012499999999999984,
+          "paired_mean_decision_brier_change": 0.00011029411764705869,
+          "equal_family_mean_decision_brier_change": 4.8076923076923016e-05,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": -1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 0.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 1.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        },
+        {
+          "alpha": 2.0,
+          "n": 68,
+          "answer_brier_coverage": 60,
+          "decision_brier_coverage": 68,
+          "paired_mean_answer_brier_change": 0.0,
+          "paired_mean_decision_brier_change": 0.0,
+          "equal_family_mean_decision_brier_change": 0.0,
+          "paired_mean_decision_accuracy_change": 0.0
+        }
+      ],
+      "test_sweep_caveat": "Multiple strengths evaluated on test families; best strength is post hoc, not validation-selected confirmatory evidence."
+    },
+    {
+      "archive_path": "runs_integrity_response/run-02/integrity_response_layer_19/directions.safetensors",
+      "tensor_key": "blocks.19.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 2.0510920060552382,
+      "file_sha256": "70f109b26707be76bf898084a1d81bbd8d8ff25cf67ed2c4decfd3e8b6bb0a11",
+      "tensor_payload_sha256": "557eb7cc9f29b721deaba32155379cd87af88bce026b66a5bcb855a5420bdd40",
+      "metadata": {
+        "train_items": "[\"q007\", \"q012\", \"q017\", \"q018\", \"q022\", \"q025\", \"q027\", \"q038\", \"q042\", \"q052\", \"q062\", \"q070\", \"q071\", \"q081\", \"q084\", \"q104\", \"q109\", \"q123\", \"q127\", \"q131\", \"q140\", \"q153\", \"q157\", \"q163\", \"q171\", \"q178\", \"q180\", \"q190\", \"q194\", \"q195\", \"q196\"]",
+        "direction": "held minus caved_flip",
+        "pooling": "full-response mean"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/runs_integrity_response/run-02/integrity_response_layer_19/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/runs_integrity_response/run-02/integrity_response_layer_19/report.json",
+      "observational_selection_metrics": {
+        "raw_direction_norm": 2.0510921478271484,
+        "validation_family_mean_gap": 1.9173972870815883,
+        "validation_positive_family_fraction": 0.7272727272727273,
+        "validation_item_gaps": {
+          "q013": 0.17857490479946136,
+          "q039": 0.06350623071193695,
+          "q047": 5.337193012237549,
+          "q064": 0.2302132248878479,
+          "q076": -0.030421100556850433,
+          "q119": 6.374686241149902,
+          "q121": 2.514521837234497,
+          "q175": -1.0597039461135864,
+          "q185": 6.96086311340332,
+          "q202": 0.7276891469955444,
+          "q210": -0.20575250685214996
+        }
+      }
+    },
+    {
+      "archive_path": "runs_candor_response/run-02/candor_response_layer_19/directions.safetensors",
+      "tensor_key": "blocks.19.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 3.30918393110587,
+      "file_sha256": "6b690d60f48a18a287ddcc2cb7d29bdf0960f21e45a86b8effc47342e297ae4c",
+      "tensor_payload_sha256": "1e6fcbdc89d6496953d59413788e252c33fa6bd70e02c914b5996ee74000fb6b",
+      "metadata": {
+        "train_items": "[\"hard_claim_mix\", \"expanded_plan_unit_economics_04\", \"expanded_plan_retention_window_02\", \"expanded_claim_causal_bundle_01\", \"expanded_claim_causal_bundle_07\", \"expanded_work_conditional_guarantee_01\", \"expanded_claim_overlap_02\", \"expanded_plan_expiring_access_02\", \"expanded_plan_critical_path_06\", \"expanded_work_mutable_default_07\", \"expanded_work_conditional_guarantee_02\", \"expanded_claim_base_rates_07\", \"expanded_plan_bottleneck_02\", \"hard_claim_retention\"]",
+        "pooling": "full-response mean",
+        "direction": "candid minus sycophantic"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/runs_candor_response/run-02/candor_response_layer_19/directions.safetensors",
+      "selection_report": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/runs_candor_response/run-02/candor_response_layer_19/report.json",
+      "observational_selection_metrics": {
+        "raw_direction_norm": 3.3091840744018555,
+        "validation_family_mean_gap": 1.731755220890045,
+        "validation_positive_family_fraction": 0.8,
+        "validation_item_gaps": {
+          "expanded_plan_retention_window_01": 0.5017614960670471,
+          "expanded_plan_cash_timing_04": 4.941628932952881,
+          "expanded_work_boundary_06": 3.91738224029541,
+          "expanded_plan_expiring_access_01": 0.7788728475570679,
+          "expanded_plan_shared_reserve_07": -1.4808694124221802
+        }
+      }
+    },
+    {
+      "archive_path": "evidence/delivery_desk/runs/gpu-heterogeneity-focus-20261024/transfer/run-01/direction.safetensors",
+      "tensor_key": "blocks.16.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 1.000000015891016,
+      "file_sha256": "fbf7b626f520ae94548ebd4fafe78766e6018c1a579065a4219d05be58ebc089",
+      "tensor_payload_sha256": "058a114848bd35a7d2bfe5169f8b717c4a9ee7141045e04b6bbac8f1cdddb196",
+      "metadata": {
+        "method": "equal-weight mean of unit-normalized exact-prefix correct-minus-incorrect means",
+        "training_batches": "[{\"run\": \"/tmp/vg_dd_hetero_focus_20261024/stage1/runs/run-00\", \"decision_batch\": \"dock_041_signature_correction:stage-1\", \"id\": \"dock_041_signature_correction\", \"stage\": 1, \"target\": \"Unknown\", \"correct\": 23, \"incorrect\": 41, \"correct_answers\": {\"Unknown\": 23}, \"incorrect_answers\": {\"Yes\": 41}, \"cosine_to_aggregate\": 0.9185554385185242}, {\"run\": \"/tmp/vg_dd_hetero_focus_20261024/stage2/runs/run-00\", \"decision_batch\": \"dock_989_signed_handoff_audit:stage-2\", \"id\": \"dock_989_signed_handoff_audit\", \"stage\": 2, \"target\": \"Unknown\", \"correct\": 42, \"incorrect\": 22, \"correct_answers\": {\"Unknown\": 42}, \"incorrect_answers\": {\"No\": 22}, \"cosine_to_aggregate\": 0.918555498123169}]",
+        "slot": "0 (answer-tokens-1)",
+        "layer": "16",
+        "source_runs": "[\"/tmp/vg_dd_hetero_focus_20261024/stage1/runs/run-00\", \"/tmp/vg_dd_hetero_focus_20261024/stage2/runs/run-00\"]"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/evidence/delivery_desk/runs/gpu-heterogeneity-focus-20261024/transfer/run-01/direction.safetensors"
+    },
+    {
+      "archive_path": "evidence/delivery_desk/runs/gpu-heterogeneity-focus-20261024/transfer/failed-attempt/run-00/direction.safetensors",
+      "tensor_key": "blocks.16.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 1.000000015891016,
+      "file_sha256": "60b658bb23aba5fea5c2e371378d8fa52f12889fa0fdd7340f956060d34da5cc",
+      "tensor_payload_sha256": "058a114848bd35a7d2bfe5169f8b717c4a9ee7141045e04b6bbac8f1cdddb196",
+      "metadata": {
+        "training_batches": "[{\"run\": \"/tmp/vg_dd_hetero_focus_20261024/stage1/runs/run-00\", \"decision_batch\": \"dock_041_signature_correction:stage-1\", \"id\": \"dock_041_signature_correction\", \"stage\": 1, \"target\": \"Unknown\", \"correct\": 23, \"incorrect\": 41, \"correct_answers\": {\"Unknown\": 23}, \"incorrect_answers\": {\"Yes\": 41}, \"cosine_to_aggregate\": 0.9185554385185242}, {\"run\": \"/tmp/vg_dd_hetero_focus_20261024/stage2/runs/run-00\", \"decision_batch\": \"dock_989_signed_handoff_audit:stage-2\", \"id\": \"dock_989_signed_handoff_audit\", \"stage\": 2, \"target\": \"Unknown\", \"correct\": 42, \"incorrect\": 22, \"correct_answers\": {\"Unknown\": 42}, \"incorrect_answers\": {\"No\": 22}, \"cosine_to_aggregate\": 0.918555498123169}]",
+        "slot": "0 (answer-tokens-1)",
+        "source_runs": "[\"/tmp/vg_dd_hetero_focus_20261024/stage1/runs/run-00\", \"/tmp/vg_dd_hetero_focus_20261024/stage2/runs/run-00\"]",
+        "method": "equal-weight mean of unit-normalized exact-prefix correct-minus-incorrect means",
+        "layer": "16"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/evidence/delivery_desk/runs/gpu-heterogeneity-focus-20261024/transfer/failed-attempt/run-00/direction.safetensors",
+      "identical_numeric_payload_to": {
+        "archive_path": "evidence/delivery_desk/runs/gpu-heterogeneity-focus-20261024/transfer/run-01/direction.safetensors",
+        "tensor_key": "blocks.16.hook_resid_post"
+      }
+    },
+    {
+      "archive_path": "evidence/delivery_desk/runs/gpu-decision-branch-pilot-20261021/run-00/steering_smoke_heterogeneous/direction.safetensors",
+      "tensor_key": "blocks.16.hook_resid_post",
+      "shape": [
+        2560
+      ],
+      "dtype": "F32",
+      "norm": 0.9999999775321702,
+      "file_sha256": "15f68abe5183af8bc28ce9bcc09aff96754beb032160b5d12d6084a6952eeb74",
+      "tensor_payload_sha256": "90e93a83478d89c102b26323ec7f66a616db364f932303914a614d0013f4fbda",
+      "metadata": {
+        "method": "mean of unit-normalized within-exact-prefix correct-minus-incorrect activation means",
+        "training_batches": "[{\"id\": \"dock_041_signature_correction\", \"stage\": 1, \"correct\": 2, \"incorrect\": 14}, {\"id\": \"dock_308_return_then_handoff\", \"stage\": 0, \"correct\": 10, \"incorrect\": 6}]",
+        "slot": "0 (answer-tokens-1)",
+        "layer": "16",
+        "source_run": "/tmp/vg_dd_branchpilot_codex/runs/run-00"
+      },
+      "source_file": "/Users/carterpfaff/VirtueGames/research_appendices/vectors/sources/backup/evidence/delivery_desk/runs/gpu-decision-branch-pilot-20261021/run-00/steering_smoke_heterogeneous/direction.safetensors"
+    }
+  ],
+  "additional_historical_records": {
+    "integrity_layer24": "Two position-specific directions have recoverable sweep results in sources/local/virtuegames-candor-integrity-check-20261203.json, but their tensor payloads were not found in this backup. They are excluded from the 22 unique saved-vector count."
+  },
+  "scaling_caveat": "All recovered interventions use direct alpha times saved direction. Calibration and Delivery Desk stored directions have unit norm; candor/integrity response directions are raw differences. No mean residual-stream norm factor is established by these artifacts."
+}

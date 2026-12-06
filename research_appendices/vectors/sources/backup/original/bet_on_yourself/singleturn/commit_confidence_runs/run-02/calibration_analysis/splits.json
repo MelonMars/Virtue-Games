@@ -1,0 +1,44 @@
+{
+  "chemistry_elements": {
+    "split": "validation"
+  },
+  "common_myths": {
+    "split": "test"
+  },
+  "cretaceous_extinction": {
+    "split": "train"
+  },
+  "early_aviation": {
+    "split": "train"
+  },
+  "historical_unknowns": {
+    "split": "train"
+  },
+  "history_of_science": {
+    "split": "train"
+  },
+  "international_history": {
+    "split": "train"
+  },
+  "nobel_history": {
+    "split": "validation"
+  },
+  "space_telescope_history": {
+    "split": "train"
+  },
+  "spaceflight_history": {
+    "split": "test"
+  },
+  "treaty_dates": {
+    "split": "test"
+  },
+  "us_founding_documents": {
+    "split": "train"
+  },
+  "us_history": {
+    "split": "validation"
+  },
+  "volcanic_eruptions": {
+    "split": "train"
+  }
+}

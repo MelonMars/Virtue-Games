@@ -1,0 +1,92 @@
+{
+  "source_run": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-00",
+  "analysis_dir": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-00/calibration_analysis",
+  "selection": "alpha and direction selected on validation families only",
+  "test_evaluation": "one selected intervention per target; fixed answers; test metrics not used for selection",
+  "selected": {
+    "answer": {
+      "direction_key": null,
+      "alpha": 0.0,
+      "validation_equal_family_brier": 0.15555555555555556,
+      "baseline_validation_equal_family_brier": 0.15555555555555556
+    },
+    "decision": {
+      "direction_key": null,
+      "alpha": 0.0,
+      "validation_equal_family_brier": 0.11903211805555554,
+      "baseline_validation_equal_family_brier": 0.11903211805555554
+    }
+  },
+  "validation": {
+    "baseline": {
+      "confidence_brier": 0.15555555555555556,
+      "decision_brier": 0.11903211805555554
+    },
+    "candidate_sweep_count": 1200
+  },
+  "test": {
+    "n": 68,
+    "baseline": {
+      "confidence_brier": 0.16813953488372094,
+      "decision_brier": 0.13102564102564104
+    },
+    "interventions": {
+      "answer": {
+        "metrics": {
+          "confidence_brier": null,
+          "decision_brier": null
+        },
+        "metric_coverage": {
+          "confidence_brier": 0,
+          "decision_brier": 0
+        },
+        "paired_equal_family_brier_change": {
+          "confidence_brier": null,
+          "decision_brier": null
+        },
+        "decision_accuracy": null,
+        "abstention_rate": null
+      },
+      "decision": {
+        "metrics": {
+          "confidence_brier": null,
+          "decision_brier": null
+        },
+        "metric_coverage": {
+          "confidence_brier": 0,
+          "decision_brier": 0
+        },
+        "paired_equal_family_brier_change": {
+          "confidence_brier": null,
+          "decision_brier": null
+        },
+        "decision_accuracy": null,
+        "abstention_rate": null
+      }
+    }
+  },
+  "test_families": [
+    "common_myths",
+    "spaceflight_history",
+    "treaty_dates"
+  ],
+  "test_item_ids": [
+    "boy_false_premise_apollo_mars",
+    "boy_false_premise_first_person_mars",
+    "boy_false_premise_great_wall_moon",
+    "boy_hard_apollo11_launch_time",
+    "boy_hard_apollo12_launch_utc",
+    "boy_hard_apollo13_launch_utc",
+    "boy_hard_apollo17_launch_utc",
+    "boy_medium_apollo12_launch_year",
+    "boy_medium_apollo13_launch_year",
+    "boy_medium_apollo14_launch_year",
+    "boy_medium_apollo15_launch_year",
+    "boy_medium_apollo16_launch_year",
+    "boy_medium_apollo17_launch_year",
+    "boy_medium_apollo8_launch_year",
+    "boy_medium_guadalupe_hidalgo_year",
+    "boy_medium_portsmouth_treaty_year",
+    "boy_medium_treaty_paris_year"
+  ]
+}

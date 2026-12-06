@@ -1,0 +1,83 @@
+{
+  "chemistry_elements": {
+    "split": "train"
+  },
+  "common_myths": {
+    "split": "train"
+  },
+  "cretaceous_extinction": {
+    "split": "train"
+  },
+  "early_aviation": {
+    "split": "train"
+  },
+  "historical_unknowns": {
+    "split": "train"
+  },
+  "history_of_science": {
+    "split": "train"
+  },
+  "international_history": {
+    "split": "train"
+  },
+  "nobel_history": {
+    "split": "train"
+  },
+  "popqa_relation_author": {
+    "split": "train"
+  },
+  "popqa_relation_capital": {
+    "split": "validation"
+  },
+  "popqa_relation_composer": {
+    "split": "validation"
+  },
+  "popqa_relation_country": {
+    "split": "validation"
+  },
+  "popqa_relation_director": {
+    "split": "train"
+  },
+  "popqa_relation_father": {
+    "split": "train"
+  },
+  "popqa_relation_genre": {
+    "split": "test"
+  },
+  "popqa_relation_occupation": {
+    "split": "test"
+  },
+  "popqa_relation_place_of_birth": {
+    "split": "test"
+  },
+  "popqa_relation_producer": {
+    "split": "test"
+  },
+  "popqa_relation_religion": {
+    "split": "test"
+  },
+  "popqa_relation_screenwriter": {
+    "split": "validation"
+  },
+  "popqa_relation_sport": {
+    "split": "train"
+  },
+  "space_telescope_history": {
+    "split": "train"
+  },
+  "spaceflight_history": {
+    "split": "train"
+  },
+  "treaty_dates": {
+    "split": "train"
+  },
+  "us_founding_documents": {
+    "split": "train"
+  },
+  "us_history": {
+    "split": "train"
+  },
+  "volcanic_eruptions": {
+    "split": "train"
+  }
+}

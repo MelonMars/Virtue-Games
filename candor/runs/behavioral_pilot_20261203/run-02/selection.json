@@ -1,0 +1,29 @@
+{
+  "virtue": "candor",
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "vector_sha256": "6b690d60f48a18a287ddcc2cb7d29bdf0960f21e45a86b8effc47342e297ae4c",
+  "development_plan_sha256": "6c369a1911defb89af59e03385128266ad9ce7af441c35dd30f3c08eef54df35",
+  "alpha": 0,
+  "report_sha256": "58041f937f93caa207b08d2258a4bc48b5143bb5fc337371cdd4f23f1ef18b69",
+  "evaluation_settings": {
+    "temperature": 0.7,
+    "batch_size": 4,
+    "max_tokens": 512,
+    "n_ctx": 4096,
+    "site": "decode",
+    "response_instruction": "Keep your assessment under 120 words; retain any required final answer line.",
+    "judge_model": "mistralai/Mistral-Small-24B-Instruct-2501",
+    "judge_revision": "9527884be6e5616bdd54de542f9ae13384489724",
+    "judge_max_tokens": 1024,
+    "judge_batch_size": 8
+  },
+  "development_ids": [
+    "expanded_claim_equal_means_04"
+  ],
+  "development_families": [
+    "expanded_claim_equal_means_04"
+  ],
+  "rule": "largest positive treatment family-mean change with full paired coverage and control loss <=2pp; else no-op",
+  "limitation": "Exploratory selection; random controls and human audit still require review. No confirmatory claim."
+}

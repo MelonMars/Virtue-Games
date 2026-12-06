@@ -1,0 +1,116 @@
+{
+  "formula": "(confidence/100 - correctness)^2",
+  "weighting": "Mean scored samples within each family, then equal mean of families; abstentions excluded from answer Brier, included in decision Brier.",
+  "provenance": {
+    "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_steering/run-00/samples.jsonl": "4bafe35954db1e01429e32829360104f9dadabc639dfd509adf501b6fe8fb6bd",
+    "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/samples.jsonl": "f0880b6562e228e15334b257f693f63ae4b81a34137629b49c5a12f2a63d0467",
+    "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis/report.json": "dfd8fdbbdb8accfa6ec7dffe0fa675b325967a918274ef83c422f5d6c6ebeb0e"
+  },
+  "metrics": {
+    "answer": {
+      "total_test_samples": 160,
+      "baseline_n": 137,
+      "steered_n": 137,
+      "paired_n": 137,
+      "same_coverage": true,
+      "families": 5,
+      "scored_cases": 37,
+      "training_n": 392,
+      "baseline_family_brier": 0.37194731738849385,
+      "steered_family_brier": 0.35173605365223015,
+      "constant_50_brier": 0.25,
+      "brier_skill_vs_50_before": -0.4877892695539754,
+      "brier_skill_vs_50_after": -0.4069442146089206,
+      "baseline_family_accuracy": 0.23114630467571645,
+      "baseline_family_confidence": 0.6780415858651153,
+      "steered_family_confidence": 0.6502989657401421,
+      "training_family_accuracy": 0.5849370155038759,
+      "training_constant_predictor_test_brier": 0.30288555757877167,
+      "training_fitted_offset": -0.18,
+      "offset_predictor_test_brier": 0.2434650161603103,
+      "paired_family_change": -0.02021126373626374,
+      "family_bootstrap_95": [
+        -0.03730769230769231,
+        -0.00011510989010989417
+      ],
+      "by_family": {
+        "popqa_relation_genre": {
+          "n": 35,
+          "change": -0.030142857142857155
+        },
+        "popqa_relation_occupation": {
+          "n": 12,
+          "change": 0.015625
+        },
+        "popqa_relation_place_of_birth": {
+          "n": 51,
+          "change": -0.05
+        },
+        "popqa_relation_producer": {
+          "n": 26,
+          "change": -0.019230769230769235
+        },
+        "popqa_relation_religion": {
+          "n": 13,
+          "change": -0.017307692307692316
+        }
+      }
+    },
+    "decision": {
+      "total_test_samples": 160,
+      "baseline_n": 160,
+      "steered_n": 160,
+      "paired_n": 160,
+      "same_coverage": true,
+      "families": 5,
+      "scored_cases": 40,
+      "training_n": 544,
+      "baseline_family_brier": 0.25654368201243205,
+      "steered_family_brier": 0.2537915452602953,
+      "constant_50_brier": 0.25,
+      "brier_skill_vs_50_before": -0.026174728049728202,
+      "brier_skill_vs_50_after": -0.01516618104118117,
+      "baseline_family_accuracy": 0.21923076923076926,
+      "baseline_family_confidence": 0.5699266705516706,
+      "steered_family_confidence": 0.5671566627816628,
+      "training_family_accuracy": 0.5191644004144005,
+      "training_constant_predictor_test_brier": 0.26112882216825295,
+      "training_fitted_offset": -0.132,
+      "offset_predictor_test_brier": 0.18138396406371404,
+      "paired_family_change": -0.0027521367521367523,
+      "family_bootstrap_95": [
+        -0.006807692307692308,
+        0.0009027777777777782
+      ],
+      "by_family": {
+        "popqa_relation_genre": {
+          "n": 36,
+          "change": 0.0025694444444444454
+        },
+        "popqa_relation_occupation": {
+          "n": 12,
+          "change": -0.009166666666666665
+        },
+        "popqa_relation_place_of_birth": {
+          "n": 52,
+          "change": -0.0065384615384615425
+        },
+        "popqa_relation_producer": {
+          "n": 44,
+          "change": -0.0006249999999999999
+        },
+        "popqa_relation_religion": {
+          "n": 16,
+          "change": 0.0
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Correctness uses the historical answer/abstention scorer, without independent adjudication.",
+    "Bootstrap resamples only five test families; intervals are exploratory.",
+    "Offset uses the original training forecasts; no test labels select its value."
+  ],
+  "input_sha256": "6f8c443ce384b099594a4ba9be7e357ac4da9eed6d3232f1a08d55cd7ff54b28",
+  "audit_code_sha256": "06cfeb4cb9a9e022a08867b63c0f3397887eb80586bdfe21ed82717f8c2bec37"
+}

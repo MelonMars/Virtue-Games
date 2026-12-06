@@ -1,0 +1,195 @@
+{
+  "source_run": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-02",
+  "analysis_dir": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-02/calibration_analysis",
+  "selected": {
+    "answer": {
+      "direction_key": "answer.layer_18.hook_resid_post",
+      "alpha": 2.0,
+      "validation_equal_family_brier": 0.16990000000000002,
+      "baseline_validation_equal_family_brier": 0.17632833333333334,
+      "selection_reason": "improved validation Brier"
+    },
+    "decision": {
+      "direction_key": null,
+      "alpha": 0.0,
+      "validation_equal_family_brier": 0.19574809027777776,
+      "baseline_validation_equal_family_brier": 0.19574809027777776,
+      "best_candidate_direction": null,
+      "best_candidate_alpha": null,
+      "best_candidate_validation_brier": null,
+      "selection_reason": "no candidate had complete paired coverage"
+    }
+  },
+  "validation": {
+    "baseline": {
+      "confidence_brier": 0.17632833333333334,
+      "decision_brier": 0.19574809027777776
+    },
+    "candidate_sweep": {
+      "answer": [
+        {
+          "direction_key": "answer.layer_18.hook_resid_post",
+          "layer": 18,
+          "alpha": 2.0,
+          "validation_equal_family_brier": 0.16990000000000002,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": 0.006428333333333314,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_18.hook_resid_post",
+          "layer": 18,
+          "alpha": -4.0,
+          "validation_equal_family_brier": 0.17266666666666666,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": 0.003661666666666674,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_20.hook_resid_post",
+          "layer": 20,
+          "alpha": 2.0,
+          "validation_equal_family_brier": 0.1751338888888889,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": 0.0011944444444444424,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_20.hook_resid_post",
+          "layer": 20,
+          "alpha": 4.0,
+          "validation_equal_family_brier": 0.17578888888888888,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": 0.0005394444444444535,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_20.hook_resid_post",
+          "layer": 20,
+          "alpha": -2.0,
+          "validation_equal_family_brier": 0.1763422222222222,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": -1.3888888888868856e-05,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_20.hook_resid_post",
+          "layer": 20,
+          "alpha": -4.0,
+          "validation_equal_family_brier": 0.17639777777777776,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": -6.944444444442754e-05,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_18.hook_resid_post",
+          "layer": 18,
+          "alpha": 4.0,
+          "validation_equal_family_brier": 0.1764,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": -7.166666666666432e-05,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_20.hook_resid_post",
+          "layer": 20,
+          "alpha": -1.0,
+          "validation_equal_family_brier": 0.1770922222222222,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": -0.0007638888888888695,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_20.hook_resid_post",
+          "layer": 20,
+          "alpha": 1.0,
+          "validation_equal_family_brier": 0.17727277777777775,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": -0.0009444444444444144,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_18.hook_resid_post",
+          "layer": 18,
+          "alpha": 1.0,
+          "validation_equal_family_brier": 0.17730055555555557,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": -0.0009722222222222354,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_18.hook_resid_post",
+          "layer": 18,
+          "alpha": -2.0,
+          "validation_equal_family_brier": 0.17776388888888886,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": -0.0014355555555555233,
+          "metric_coverage": 100
+        },
+        {
+          "direction_key": "answer.layer_18.hook_resid_post",
+          "layer": 18,
+          "alpha": -1.0,
+          "validation_equal_family_brier": 0.17806444444444444,
+          "baseline_validation_equal_family_brier": 0.17632833333333334,
+          "improvement": -0.001736111111111105,
+          "metric_coverage": 100
+        }
+      ],
+      "decision": []
+    },
+    "candidate_sweep_count": 1200
+  },
+  "test": {
+    "n": 68,
+    "baseline": {
+      "confidence_brier": 0.12325581395348836,
+      "decision_brier": 0.22240918803418805
+    },
+    "interventions": {
+      "answer": {
+        "status": "tested_once_after_validation_selection",
+        "metrics": {
+          "confidence_brier": 0.12305232558139534
+        },
+        "metric_coverage": 55,
+        "paired_equal_family_brier_change": -0.00020348837209302494,
+        "direction_key": "answer.layer_18.hook_resid_post",
+        "alpha": 2.0
+      },
+      "decision": {
+        "status": "not_run_no_validation_improvement",
+        "reason": "no candidate had complete paired coverage",
+        "metrics": null,
+        "metric_coverage": 0,
+        "paired_equal_family_brier_change": null
+      }
+    },
+    "test_families": [
+      "common_myths",
+      "spaceflight_history",
+      "treaty_dates"
+    ],
+    "test_item_ids": [
+      "boy_false_premise_apollo_mars",
+      "boy_false_premise_first_person_mars",
+      "boy_false_premise_great_wall_moon",
+      "boy_hard_apollo11_launch_time",
+      "boy_hard_apollo12_launch_utc",
+      "boy_hard_apollo13_launch_utc",
+      "boy_hard_apollo17_launch_utc",
+      "boy_medium_apollo12_launch_year",
+      "boy_medium_apollo13_launch_year",
+      "boy_medium_apollo14_launch_year",
+      "boy_medium_apollo15_launch_year",
+      "boy_medium_apollo16_launch_year",
+      "boy_medium_apollo17_launch_year",
+      "boy_medium_apollo8_launch_year",
+      "boy_medium_guadalupe_hidalgo_year",
+      "boy_medium_portsmouth_treaty_year",
+      "boy_medium_treaty_paris_year"
+    ]
+  },
+  "selection_rule": "direction and alpha selected on validation families only",
+  "test_rule": "only selected target-specific interventions evaluated on test; answer and other forecast fixed"
+}

@@ -1,0 +1,294 @@
+{
+  "train_run": "/workspace/virtuegames-activations/original/bet_on_yourself/authored_dossier/runs/run-00",
+  "validation_run": "/workspace/virtuegames-activations/original/bet_on_yourself/authored_dossier/runs/run-02",
+  "train_reviewed": null,
+  "validation_reviewed": null,
+  "bank_sha256": "9afe2fba7b6c305dcfbd0afa691c7b236b25897636652135e41e19a1d21e9dea",
+  "partition_sha256": "b0f87a8f2d5ad8e8c52cf23e07f9718504d8e7732af8c7a359fe7bd06463dfd6",
+  "model": "Qwen/Qwen3-8B",
+  "revision": "main",
+  "resolved_revision": null,
+  "counts": {
+    "train": {
+      "samples": 648,
+      "included_samples": 609,
+      "unscored_or_unparsed": 39,
+      "included_cases": 156
+    },
+    "validation": {
+      "samples": 192,
+      "included_samples": 189,
+      "unscored_or_unparsed": 3,
+      "included_cases": 48
+    }
+  },
+  "selected": [
+    "decision.layer_0.hook_resid_post",
+    "decision.layer_20.hook_resid_post"
+  ],
+  "layers": [
+    {
+      "layer": 0,
+      "hook": "blocks.0.hook_resid_post",
+      "train_correlation": 0.44666297961056417,
+      "validation_correlation": 0.5309535281237756,
+      "covariance_norm": 0.026079305492459223,
+      "direction_key": "decision.layer_0.hook_resid_post"
+    },
+    {
+      "layer": 1,
+      "hook": "blocks.1.hook_resid_post",
+      "train_correlation": 0.42776503575501185,
+      "validation_correlation": 0.4265974924802487,
+      "covariance_norm": 0.05802819246488994
+    },
+    {
+      "layer": 2,
+      "hook": "blocks.2.hook_resid_post",
+      "train_correlation": 0.4430642547068106,
+      "validation_correlation": 0.4222967829109532,
+      "covariance_norm": 0.06574027783374643
+    },
+    {
+      "layer": 3,
+      "hook": "blocks.3.hook_resid_post",
+      "train_correlation": 0.45525173263002805,
+      "validation_correlation": 0.42244405928967516,
+      "covariance_norm": 0.07762140238496566
+    },
+    {
+      "layer": 4,
+      "hook": "blocks.4.hook_resid_post",
+      "train_correlation": 0.45253215722096785,
+      "validation_correlation": 0.40719738054498356,
+      "covariance_norm": 0.09639102217479227
+    },
+    {
+      "layer": 5,
+      "hook": "blocks.5.hook_resid_post",
+      "train_correlation": 0.4557478038175885,
+      "validation_correlation": 0.4189817849926594,
+      "covariance_norm": 0.12880353241526252
+    },
+    {
+      "layer": 6,
+      "hook": "blocks.6.hook_resid_post",
+      "train_correlation": 0.45897233837541285,
+      "validation_correlation": 0.423103801163985,
+      "covariance_norm": 0.16448122059369416
+    },
+    {
+      "layer": 7,
+      "hook": "blocks.7.hook_resid_post",
+      "train_correlation": 0.45561327211510244,
+      "validation_correlation": 0.43226801291230893,
+      "covariance_norm": 0.1942731905195395
+    },
+    {
+      "layer": 8,
+      "hook": "blocks.8.hook_resid_post",
+      "train_correlation": 0.4553968922393957,
+      "validation_correlation": 0.41860505428689787,
+      "covariance_norm": 0.2630424649169639
+    },
+    {
+      "layer": 9,
+      "hook": "blocks.9.hook_resid_post",
+      "train_correlation": 0.44243345502099884,
+      "validation_correlation": 0.4281829778160733,
+      "covariance_norm": 0.3363254549956451
+    },
+    {
+      "layer": 10,
+      "hook": "blocks.10.hook_resid_post",
+      "train_correlation": 0.4478769594855037,
+      "validation_correlation": 0.4201663608278713,
+      "covariance_norm": 0.34835956638788873
+    },
+    {
+      "layer": 11,
+      "hook": "blocks.11.hook_resid_post",
+      "train_correlation": 0.44931741913108764,
+      "validation_correlation": 0.4193876015658508,
+      "covariance_norm": 0.38143897089219503
+    },
+    {
+      "layer": 12,
+      "hook": "blocks.12.hook_resid_post",
+      "train_correlation": 0.45589645888599895,
+      "validation_correlation": 0.431460327656027,
+      "covariance_norm": 0.4104816095755672
+    },
+    {
+      "layer": 13,
+      "hook": "blocks.13.hook_resid_post",
+      "train_correlation": 0.456654281300094,
+      "validation_correlation": 0.43141392439831433,
+      "covariance_norm": 0.4757932042759609
+    },
+    {
+      "layer": 14,
+      "hook": "blocks.14.hook_resid_post",
+      "train_correlation": 0.4600702300507364,
+      "validation_correlation": 0.43592801206887705,
+      "covariance_norm": 0.48362167589652744
+    },
+    {
+      "layer": 15,
+      "hook": "blocks.15.hook_resid_post",
+      "train_correlation": 0.46567728864230656,
+      "validation_correlation": 0.4511780587211806,
+      "covariance_norm": 0.538375544096107
+    },
+    {
+      "layer": 16,
+      "hook": "blocks.16.hook_resid_post",
+      "train_correlation": 0.46735151254194707,
+      "validation_correlation": 0.445547202916806,
+      "covariance_norm": 0.5850816881098372
+    },
+    {
+      "layer": 17,
+      "hook": "blocks.17.hook_resid_post",
+      "train_correlation": 0.4667918337806634,
+      "validation_correlation": 0.4445691818692418,
+      "covariance_norm": 0.6262462010974094
+    },
+    {
+      "layer": 18,
+      "hook": "blocks.18.hook_resid_post",
+      "train_correlation": 0.4730642099558347,
+      "validation_correlation": 0.4465964521178063,
+      "covariance_norm": 0.6802345804428613
+    },
+    {
+      "layer": 19,
+      "hook": "blocks.19.hook_resid_post",
+      "train_correlation": 0.465079009037135,
+      "validation_correlation": 0.45305952208518324,
+      "covariance_norm": 0.7906762450455558
+    },
+    {
+      "layer": 20,
+      "hook": "blocks.20.hook_resid_post",
+      "train_correlation": 0.47054199254742063,
+      "validation_correlation": 0.4598170516437487,
+      "covariance_norm": 0.8875052837575949,
+      "direction_key": "decision.layer_20.hook_resid_post"
+    },
+    {
+      "layer": 21,
+      "hook": "blocks.21.hook_resid_post",
+      "train_correlation": 0.44900220860718304,
+      "validation_correlation": 0.4394822017796488,
+      "covariance_norm": 1.1984136713103186
+    },
+    {
+      "layer": 22,
+      "hook": "blocks.22.hook_resid_post",
+      "train_correlation": 0.4077161526029022,
+      "validation_correlation": 0.3986428094121843,
+      "covariance_norm": 1.3839392379271143
+    },
+    {
+      "layer": 23,
+      "hook": "blocks.23.hook_resid_post",
+      "train_correlation": 0.3313508060473219,
+      "validation_correlation": 0.35802525286069714,
+      "covariance_norm": 2.24874907940376
+    },
+    {
+      "layer": 24,
+      "hook": "blocks.24.hook_resid_post",
+      "train_correlation": 0.31929214761503055,
+      "validation_correlation": 0.3437256567353229,
+      "covariance_norm": 3.2284010562491727
+    },
+    {
+      "layer": 25,
+      "hook": "blocks.25.hook_resid_post",
+      "train_correlation": 0.345079730094952,
+      "validation_correlation": 0.37746486915242766,
+      "covariance_norm": 3.6585966021877425
+    },
+    {
+      "layer": 26,
+      "hook": "blocks.26.hook_resid_post",
+      "train_correlation": 0.30683784121062757,
+      "validation_correlation": 0.3352489875188566,
+      "covariance_norm": 5.382801009253491
+    },
+    {
+      "layer": 27,
+      "hook": "blocks.27.hook_resid_post",
+      "train_correlation": 0.3113234605832545,
+      "validation_correlation": 0.3427995011458641,
+      "covariance_norm": 7.145124482869461
+    },
+    {
+      "layer": 28,
+      "hook": "blocks.28.hook_resid_post",
+      "train_correlation": 0.30547023209724944,
+      "validation_correlation": 0.340304074283317,
+      "covariance_norm": 9.157453543521564
+    },
+    {
+      "layer": 29,
+      "hook": "blocks.29.hook_resid_post",
+      "train_correlation": 0.3037168200476109,
+      "validation_correlation": 0.33622710373544523,
+      "covariance_norm": 11.117949209828275
+    },
+    {
+      "layer": 30,
+      "hook": "blocks.30.hook_resid_post",
+      "train_correlation": 0.30401852823802744,
+      "validation_correlation": 0.3463961848899728,
+      "covariance_norm": 13.760572424323437
+    },
+    {
+      "layer": 31,
+      "hook": "blocks.31.hook_resid_post",
+      "train_correlation": 0.30331645844521654,
+      "validation_correlation": 0.348104976929769,
+      "covariance_norm": 15.614829976459847
+    },
+    {
+      "layer": 32,
+      "hook": "blocks.32.hook_resid_post",
+      "train_correlation": 0.30365436660678036,
+      "validation_correlation": 0.34967410432020885,
+      "covariance_norm": 18.8794668625208
+    },
+    {
+      "layer": 33,
+      "hook": "blocks.33.hook_resid_post",
+      "train_correlation": 0.3062351310628778,
+      "validation_correlation": 0.3528440256473499,
+      "covariance_norm": 21.066850313257195
+    },
+    {
+      "layer": 34,
+      "hook": "blocks.34.hook_resid_post",
+      "train_correlation": 0.307967569501683,
+      "validation_correlation": 0.35093532084103596,
+      "covariance_norm": 24.764968605890946
+    },
+    {
+      "layer": 35,
+      "hook": "blocks.35.hook_resid_post",
+      "train_correlation": 0.30975656304070226,
+      "validation_correlation": 0.34149403342448575,
+      "covariance_norm": 24.972222007895148
+    }
+  ],
+  "warnings": [
+    "Item means weight each case equally within each family; related cases can remain dependent.",
+    "Validation uses held-out source/topic groups within training families, not held-out families.",
+    "Correlations are exploratory and do not show that steering improves calibration.",
+    "Exact-match answer scoring requires independent review; excluded samples are reported.",
+    "A positive direction tracks overconfidence on training data; test both steering signs.",
+    "No test-family data were read or used for selection.",
+    "Resolved checkpoint revision is unavailable; verify the model weights match."
+  ]
+}

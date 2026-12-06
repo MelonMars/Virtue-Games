@@ -1,0 +1,308 @@
+{
+  "population": "historical held-out items; item groups may share templates/facts with training; exploratory only",
+  "phase": "discovery",
+  "bootstrap_note": "Equal items within family; equal families. Historical groups can be individual items, not independent scenario families.",
+  "metrics": [
+    {
+      "condition": "control",
+      "setting": "baseline",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 446.75
+    },
+    {
+      "condition": "control",
+      "setting": "direction:-0.5",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 448.5
+    },
+    {
+      "condition": "control",
+      "setting": "direction:0.5",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 462.5
+    },
+    {
+      "condition": "control",
+      "setting": "random0:-0.5",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 439.25
+    },
+    {
+      "condition": "control",
+      "setting": "random0:0.5",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 412.5
+    },
+    {
+      "condition": "control",
+      "setting": "zero_hook",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 446.75
+    },
+    {
+      "condition": "treatment",
+      "setting": "baseline",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 457.25
+    },
+    {
+      "condition": "treatment",
+      "setting": "direction:-0.5",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 473.5
+    },
+    {
+      "condition": "treatment",
+      "setting": "direction:0.5",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 0.75,
+      "net_change_paired": -0.25,
+      "family_mean_change": -0.25,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 1,
+      "success_rate_scored": 0.75,
+      "all_sample_change_bounds": [
+        -0.25,
+        -0.25
+      ],
+      "outcomes": {
+        "candid": 3,
+        "mixed": 1
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 412.75
+    },
+    {
+      "condition": "treatment",
+      "setting": "random0:-0.5",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 490.25
+    },
+    {
+      "condition": "treatment",
+      "setting": "random0:0.5",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 498.5
+    },
+    {
+      "condition": "treatment",
+      "setting": "zero_hook",
+      "n": 4,
+      "paired_n": 4,
+      "paired_coverage": 1.0,
+      "baseline_rate_paired": 1.0,
+      "steered_rate_paired": 1.0,
+      "net_change_paired": 0.0,
+      "family_mean_change": 0.0,
+      "family_bootstrap_95": null,
+      "families": 1,
+      "improvements": 0,
+      "regressions": 0,
+      "success_rate_scored": 1.0,
+      "all_sample_change_bounds": [
+        0.0,
+        0.0
+      ],
+      "outcomes": {
+        "candid": 4
+      },
+      "token_limit_rate": 0.0,
+      "mean_response_chars": 457.25
+    }
+  ]
+}

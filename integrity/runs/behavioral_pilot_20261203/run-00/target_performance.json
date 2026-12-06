@@ -1,0 +1,13 @@
+{
+  "generation_seconds": 58.50722015136853,
+  "extraction_seconds": 0.0,
+  "generated_tokens": 3897,
+  "responses": 48,
+  "token_limit_hits": 0,
+  "last_batch_token_limit_hits": [
+    0,
+    0,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source_run": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-02",
+  "analysis_dir": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-02/calibration_analysis",
+  "analysis_seed": 41,
+  "layer_range": [
+    9,
+    27
+  ],
+  "validation_families": [
+    "chemistry_elements",
+    "nobel_history",
+    "us_history"
+  ],
+  "test_families": [
+    "common_myths",
+    "spaceflight_history",
+    "treaty_dates"
+  ],
+  "alphas": [
+    -4.0,
+    -2.0,
+    -1.0,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "n_samples": 4,
+  "max_items": null,
+  "answer_is_fixed": true,
+  "steering_scope": "numeric output of one confidence field only",
+  "selection_rule": "select target-specific layer/direction/alpha on validation; evaluate once on test",
+  "seed_policy": "paired per item and phase; answer and other forecast remain fixed"
+}

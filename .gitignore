@@ -1,0 +1,11 @@
+**/activations*/
+__pycache__/
+*.py[cod]
+*.md
+!evidence/README.md
+!original/README.md
+!original/*/README.md
+!original/*/*/README.md
+!behavioral/README.md
+.venv/
+*.safetensors

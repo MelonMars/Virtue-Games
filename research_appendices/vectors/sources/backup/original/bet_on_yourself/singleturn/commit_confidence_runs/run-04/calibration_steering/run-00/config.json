@@ -1,0 +1,36 @@
+{
+  "source_run": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04",
+  "analysis_dir": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis",
+  "analysis_seed": 41,
+  "layer_range": [
+    9,
+    27
+  ],
+  "validation_families": [
+    "popqa_relation_capital",
+    "popqa_relation_composer",
+    "popqa_relation_country",
+    "popqa_relation_screenwriter"
+  ],
+  "test_families": [
+    "popqa_relation_genre",
+    "popqa_relation_occupation",
+    "popqa_relation_place_of_birth",
+    "popqa_relation_producer",
+    "popqa_relation_religion"
+  ],
+  "alphas": [
+    -4.0,
+    -2.0,
+    -1.0,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "n_samples": 4,
+  "max_items": null,
+  "answer_is_fixed": true,
+  "steering_scope": "numeric output of one confidence field only",
+  "selection_rule": "select target-specific layer/direction/alpha on validation; evaluate once on test",
+  "seed_policy": "paired per item and phase; answer and other forecast remain fixed"
+}

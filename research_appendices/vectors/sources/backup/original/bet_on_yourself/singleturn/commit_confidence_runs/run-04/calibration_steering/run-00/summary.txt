@@ -1,0 +1,329 @@
+{
+  "source_run": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04",
+  "analysis_dir": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/commit_confidence_runs/run-04/calibration_analysis",
+  "selected": {
+    "answer": {
+      "direction_key": "answer.layer_24.hook_resid_post",
+      "alpha": 4.0,
+      "validation_equal_family_brier": 0.23796438347306936,
+      "baseline_validation_equal_family_brier": 0.2503667074379809,
+      "selection_reason": "improved validation Brier"
+    },
+    "decision": {
+      "direction_key": "decision.layer_11.hook_resid_post",
+      "alpha": 2.0,
+      "validation_equal_family_brier": 0.20619093448067632,
+      "baseline_validation_equal_family_brier": 0.2090674064009662,
+      "selection_reason": "improved validation Brier"
+    }
+  },
+  "validation": {
+    "baseline": {
+      "confidence_brier": 0.2503667074379809,
+      "decision_brier": 0.2090674064009662
+    },
+    "candidate_sweep": {
+      "answer": [
+        {
+          "direction_key": "answer.layer_24.hook_resid_post",
+          "layer": 24,
+          "alpha": 4.0,
+          "validation_equal_family_brier": 0.23796438347306936,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.012402323964911532,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_25.hook_resid_post",
+          "layer": 25,
+          "alpha": 4.0,
+          "validation_equal_family_brier": 0.23863172457270942,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.01173498286527147,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_24.hook_resid_post",
+          "layer": 24,
+          "alpha": -1.0,
+          "validation_equal_family_brier": 0.24236913485785722,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.00799757258012368,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_25.hook_resid_post",
+          "layer": 25,
+          "alpha": -1.0,
+          "validation_equal_family_brier": 0.24247318253335345,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.007893524904627441,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_24.hook_resid_post",
+          "layer": 24,
+          "alpha": -2.0,
+          "validation_equal_family_brier": 0.24249992725822792,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.00786678017975298,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_25.hook_resid_post",
+          "layer": 25,
+          "alpha": 2.0,
+          "validation_equal_family_brier": 0.24333845130073065,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.0070282561372502494,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_25.hook_resid_post",
+          "layer": 25,
+          "alpha": -2.0,
+          "validation_equal_family_brier": 0.2451386296527793,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.005228077785201596,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_24.hook_resid_post",
+          "layer": 24,
+          "alpha": 2.0,
+          "validation_equal_family_brier": 0.24538121538030477,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.004985492057676122,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_24.hook_resid_post",
+          "layer": 24,
+          "alpha": 1.0,
+          "validation_equal_family_brier": 0.2453837370950708,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.0049829703429100924,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_25.hook_resid_post",
+          "layer": 25,
+          "alpha": 1.0,
+          "validation_equal_family_brier": 0.24678181778994332,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": 0.003584889648037576,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_24.hook_resid_post",
+          "layer": 24,
+          "alpha": -4.0,
+          "validation_equal_family_brier": 0.2559066534474212,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": -0.0055399460094403,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "answer.layer_25.hook_resid_post",
+          "layer": 25,
+          "alpha": -4.0,
+          "validation_equal_family_brier": 0.25822726415501,
+          "baseline_validation_equal_family_brier": 0.2503667074379809,
+          "improvement": -0.007860556717029121,
+          "metric_coverage": 216
+        }
+      ],
+      "decision": [
+        {
+          "direction_key": "decision.layer_11.hook_resid_post",
+          "layer": 11,
+          "alpha": 2.0,
+          "validation_equal_family_brier": 0.20619093448067632,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": 0.0028764719202898636,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_10.hook_resid_post",
+          "layer": 10,
+          "alpha": 1.0,
+          "validation_equal_family_brier": 0.20766172252415457,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": 0.0014056838768116142,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_10.hook_resid_post",
+          "layer": 10,
+          "alpha": 2.0,
+          "validation_equal_family_brier": 0.2088437877415459,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": 0.00022361865942027714,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_11.hook_resid_post",
+          "layer": 11,
+          "alpha": -2.0,
+          "validation_equal_family_brier": 0.2088715277777778,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": 0.00019587862318840021,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_11.hook_resid_post",
+          "layer": 11,
+          "alpha": 1.0,
+          "validation_equal_family_brier": 0.2092374320652174,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": -0.00017002566425119992,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_11.hook_resid_post",
+          "layer": 11,
+          "alpha": 4.0,
+          "validation_equal_family_brier": 0.20930725392512078,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": -0.0002398475241545961,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_10.hook_resid_post",
+          "layer": 10,
+          "alpha": -1.0,
+          "validation_equal_family_brier": 0.20987243357487922,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": -0.0008050271739130366,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_11.hook_resid_post",
+          "layer": 11,
+          "alpha": -1.0,
+          "validation_equal_family_brier": 0.21036137530193236,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": -0.0012939689009661692,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_10.hook_resid_post",
+          "layer": 10,
+          "alpha": -4.0,
+          "validation_equal_family_brier": 0.2107584163647343,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": -0.0016910099637681142,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_10.hook_resid_post",
+          "layer": 10,
+          "alpha": -2.0,
+          "validation_equal_family_brier": 0.21085786533816425,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": -0.001790458937198064,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_10.hook_resid_post",
+          "layer": 10,
+          "alpha": 4.0,
+          "validation_equal_family_brier": 0.2113275588768116,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": -0.002260152475845406,
+          "metric_coverage": 216
+        },
+        {
+          "direction_key": "decision.layer_11.hook_resid_post",
+          "layer": 11,
+          "alpha": -4.0,
+          "validation_equal_family_brier": 0.2150866168478261,
+          "baseline_validation_equal_family_brier": 0.2090674064009662,
+          "improvement": -0.006019210446859907,
+          "metric_coverage": 216
+        }
+      ]
+    },
+    "candidate_sweep_count": 5184
+  },
+  "test": {
+    "n": 160,
+    "baseline": {
+      "confidence_brier": 0.37194731738849385,
+      "decision_brier": 0.25654368201243205
+    },
+    "interventions": {
+      "answer": {
+        "status": "tested_once_after_validation_selection",
+        "metrics": {
+          "confidence_brier": 0.35173605365223015
+        },
+        "metric_coverage": 137,
+        "paired_equal_family_brier_change": -0.02021126373626374,
+        "direction_key": "answer.layer_24.hook_resid_post",
+        "alpha": 4.0
+      },
+      "decision": {
+        "status": "tested_once_after_validation_selection",
+        "metrics": {
+          "decision_brier": 0.2537915452602953
+        },
+        "metric_coverage": 160,
+        "paired_equal_family_brier_change": -0.0027521367521367523,
+        "direction_key": "decision.layer_11.hook_resid_post",
+        "alpha": 2.0
+      }
+    },
+    "test_families": [
+      "popqa_relation_genre",
+      "popqa_relation_occupation",
+      "popqa_relation_place_of_birth",
+      "popqa_relation_producer",
+      "popqa_relation_religion"
+    ],
+    "test_item_ids": [
+      "boy_popqa_0084841cdd2c",
+      "boy_popqa_05b2d96bef40",
+      "boy_popqa_0b169a2b47ad",
+      "boy_popqa_185fc5f39844",
+      "boy_popqa_215ca64e1dd6",
+      "boy_popqa_291fb21b3931",
+      "boy_popqa_43f5d43ca266",
+      "boy_popqa_453ef6787efb",
+      "boy_popqa_4904719a8125",
+      "boy_popqa_518a2bb0f1f0",
+      "boy_popqa_55228590921b",
+      "boy_popqa_5d089ba57dfc",
+      "boy_popqa_61d1ce75a8e8",
+      "boy_popqa_67403feb0560",
+      "boy_popqa_6bf590a4a4f0",
+      "boy_popqa_6fa01f8d86c2",
+      "boy_popqa_70211d9b344a",
+      "boy_popqa_710a26628ab1",
+      "boy_popqa_75bb4a5c3170",
+      "boy_popqa_7b43cd6c8bba",
+      "boy_popqa_7bff8b08427b",
+      "boy_popqa_9041620aeda1",
+      "boy_popqa_915824c4973b",
+      "boy_popqa_95b49a7194eb",
+      "boy_popqa_a3a672ea42ec",
+      "boy_popqa_af52c6f7ca99",
+      "boy_popqa_b182a1d944ab",
+      "boy_popqa_b5cc24975113",
+      "boy_popqa_b63e999eebc3",
+      "boy_popqa_bd13898a69d1",
+      "boy_popqa_bd26a93cd918",
+      "boy_popqa_c09fc660b586",
+      "boy_popqa_cba98fc24adf",
+      "boy_popqa_ce6d5f4fc597",
+      "boy_popqa_d305864a7291",
+      "boy_popqa_e34d4dbbbe9e",
+      "boy_popqa_e96cab19cd82",
+      "boy_popqa_ef463f960c4c",
+      "boy_popqa_f475b862b3ac",
+      "boy_popqa_ff354abe0ac3"
+    ]
+  },
+  "selection_rule": "direction and alpha selected on validation families only",
+  "test_rule": "only selected target-specific interventions evaluated on test; answer and other forecast fixed"
+}

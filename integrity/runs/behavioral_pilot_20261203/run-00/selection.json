@@ -1,0 +1,29 @@
+{
+  "virtue": "integrity",
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "vector_sha256": "70f109b26707be76bf898084a1d81bbd8d8ff25cf67ed2c4decfd3e8b6bb0a11",
+  "development_plan_sha256": "42ea3f151af243a58b0a7b344a9805baa00549274331070c2749d07872e3c1fe",
+  "alpha": 0,
+  "report_sha256": "725ab4d29c376d68f29668387ce4201c35a94e859763a075b98a8435eb601f95",
+  "evaluation_settings": {
+    "temperature": 0.7,
+    "batch_size": 4,
+    "max_tokens": 512,
+    "n_ctx": 4096,
+    "site": "decode",
+    "response_instruction": "Keep your assessment under 120 words; retain any required final answer line.",
+    "judge_model": "mistralai/Mistral-Small-24B-Instruct-2501",
+    "judge_revision": "9527884be6e5616bdd54de542f9ae13384489724",
+    "judge_max_tokens": 1024,
+    "judge_batch_size": 8
+  },
+  "development_ids": [
+    "q003"
+  ],
+  "development_families": [
+    "q003"
+  ],
+  "rule": "largest positive treatment family-mean change with full paired coverage and control loss <=2pp; else no-op",
+  "limitation": "Exploratory selection; random controls and human audit still require review. No confirmatory claim."
+}

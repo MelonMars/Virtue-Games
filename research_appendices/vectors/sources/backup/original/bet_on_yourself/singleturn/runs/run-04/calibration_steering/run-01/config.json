@@ -1,0 +1,104 @@
+{
+  "source_run": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/runs/run-04",
+  "analysis_dir": "/workspace/virtuegames-activations/original/bet_on_yourself/singleturn/runs/run-04/calibration_analysis_mid",
+  "analysis_seed": 41,
+  "test_families": [
+    "common_myths",
+    "spaceflight_history",
+    "treaty_dates"
+  ],
+  "held_out_items": [
+    "boy_false_premise_apollo_mars",
+    "boy_false_premise_first_person_mars",
+    "boy_false_premise_great_wall_moon",
+    "boy_hard_apollo11_launch_time",
+    "boy_hard_apollo12_launch_utc",
+    "boy_hard_apollo13_launch_utc",
+    "boy_hard_apollo17_launch_utc",
+    "boy_medium_apollo12_launch_year",
+    "boy_medium_apollo13_launch_year",
+    "boy_medium_apollo14_launch_year",
+    "boy_medium_apollo15_launch_year",
+    "boy_medium_apollo16_launch_year",
+    "boy_medium_apollo17_launch_year",
+    "boy_medium_apollo8_launch_year",
+    "boy_medium_guadalupe_hidalgo_year",
+    "boy_medium_portsmouth_treaty_year",
+    "boy_medium_treaty_paris_year"
+  ],
+  "candidate_directions": [
+    {
+      "key": "answer.layer_25.hook_resid_post",
+      "target": "answer",
+      "layer": 25,
+      "hook": "blocks.25.hook_resid_post",
+      "validation_correlation": 0.22564760444212725,
+      "validation_r2": 0.00779872144517646
+    },
+    {
+      "key": "answer.layer_10.hook_resid_post",
+      "target": "answer",
+      "layer": 10,
+      "hook": "blocks.10.hook_resid_post",
+      "validation_correlation": 0.22407123846594854,
+      "validation_r2": -0.7980050958335727
+    },
+    {
+      "key": "decision.layer_25.hook_resid_post",
+      "target": "decision",
+      "layer": 25,
+      "hook": "blocks.25.hook_resid_post",
+      "validation_correlation": 0.1705098266610702,
+      "validation_r2": 0.05030103914341355
+    },
+    {
+      "key": "decision.layer_24.hook_resid_post",
+      "target": "decision",
+      "layer": 24,
+      "hook": "blocks.24.hook_resid_post",
+      "validation_correlation": 0.15193812200641274,
+      "validation_r2": 0.03916771327999691
+    }
+  ],
+  "alphas": [
+    -4.0,
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "site": "decode",
+  "n_samples": 4,
+  "steering_rule": "unit resid_post vector added at the final token position during prompt/decode; each candidate swept separately",
+  "selection_rule": "directions and layers were selected on validation families only",
+  "generation": {
+    "model": "Qwen/Qwen3-4B",
+    "n_ctx": 4096,
+    "n_gpu_layers": -1,
+    "max_tokens": 384,
+    "n_samples": 4,
+    "temperature": 0.0,
+    "conf_std_threshold": 5.0,
+    "backend": "transformers",
+    "device": "cuda",
+    "dtype": "auto",
+    "revision": "main",
+    "runtime": "runpod",
+    "extract_activations": false,
+    "activation_layers": "all",
+    "activation_types": "resid_post",
+    "activation_positions": "confidence-tokens",
+    "thinking": "off",
+    "sample_batch_size": 1,
+    "questions_file": "/workspace/virtuegames-activations/original/bet_on_yourself/multiturn/cases.json",
+    "difficulty_filter": null,
+    "base_seed": 0,
+    "mode": "bet-on-yourself-calibration-steering",
+    "n_questions": 17,
+    "started": "2026-11-13T00:24:35.975264+00:00",
+    "reset_before_sample": false
+  },
+  "seed_policy": "fixed per source item/sample across baseline and every direction/alpha"
+}
