@@ -9,3 +9,4 @@ __pycache__/
 !behavioral/README.md
 .venv/
 *.safetensors
+server_save/
